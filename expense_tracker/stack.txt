@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys; import traceback; f=open('stack.txt', 'w'); sys.stderr=f; import app.main
+                                                                          ^^^^^^^^^^^^^^^
+  File "C:\Users\sevva\OneDrive\Desktop\cloud\expense_tracker\app\main.py", line 2, in <module>
+    from app.db.database import engine, Base
+  File "C:\Users\sevva\OneDrive\Desktop\cloud\expense_tracker\app\db\database.py", line 5, in <module>
+    engine = create_engine(settings.DATABASE_URL)
+  File "<string>", line 2, in create_engine
+  File "C:\Users\sevva\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\sevva\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\engine\create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+  File "C:\Users\sevva\AppData\Local\Programs\Python\Python313\Lib\site-packages\sqlalchemy\dialects\postgresql\psycopg2.py", line 696, in import_dbapi
+    import psycopg2
+ModuleNotFoundError: No module named 'psycopg2'
